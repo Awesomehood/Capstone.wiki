@@ -1,1 +1,15 @@
-Welcome to the Capstone wiki!
+### Welcome to William Atwood's Capstone wiki!
+This is the GitHub wiki for my Capstone Project at Champlain College, the project will take place during the 2021-2022 academic year. There are two parts of the Project, the design phase and the implementation phase. 
+
+## William Atwood
+* About me
+* LinkedIn
+* Email 
+* Other Projects
+
+## Capstone Design (CCC-410)
+* [Topic Idea #1](https://github.com/Awesomehood/Capstone/wiki/Topic-Idea-1)
+* [Topic Idea #2](https://github.com/Awesomehood/Capstone/wiki/Topic-Idea-2)
+
+## Capstone Implantation 
+Coming Spring 2022
