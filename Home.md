@@ -8,7 +8,7 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 * Other Projects
 
 # [Capstone Design (CCC-410)](https://github.com/Awesomehood/Capstone/wiki/Capstone-Design) 
-* [Topic Idea #1 - Ransom](https://github.com/Awesomehood/Capstone/wiki/Topic-Idea-1)
+* [Topic 1 - Ransomware Defense for Small Organizations ](https://github.com/Awesomehood/Capstone/wiki/Ransomware-Defense-for-Small-Organizations)
 * [Topic Idea #2](https://github.com/Awesomehood/Capstone/wiki/Topic-Idea-2)
 
 ## Capstone Implantation 
