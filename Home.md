@@ -4,7 +4,23 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 ## William Atwood
 * [About me](https://github.com/Awesomehood/Capstone/wiki/About-Me)
 * [LinkedIn](https://www.linkedin.com/in/william-atwood-4b765316a/)
->! email
+
+<!DOCTYPE html>
+<head>
+<head>
+</head>
+<body>
+    <details>
+        <summary><b>Emails</b></summary>
+            <p>
+                <b> <u> William.atwood917@gmail.com <b> <u> 
+            </p>
+            <p>           
+                 William.atwood@mymail.champlain.edu (will be removed after June 2022)
+            </p>
+    </details>        
+</body>
+</html>
 * Other Projects
 
 # [Capstone Design (CCC-410)](https://github.com/Awesomehood/Capstone/wiki/Capstone-Design) 
