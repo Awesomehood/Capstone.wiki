@@ -1,5 +1,6 @@
 # The Topic
 An Advanced Persistent Threat (APT) is a often stealthy threat actor, most commonly a nation state or state sponsored group, which gains access to a network or system and remains undetected but active for a long period of time. This capstone project is to find one, analyze it and demonstrate how it works.
+
 ![https://commons.wikimedia.org/wiki/File:Advanced_persistent_threat_lifecycle.jpg](https://upload.wikimedia.org/wikipedia/commons/7/73/Advanced_persistent_threat_lifecycle.jpg)
 [image source](https://commons.wikimedia.org/wiki/File:Advanced_persistent_threat_lifecycle.jpg)
 # Overview
