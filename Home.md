@@ -26,7 +26,7 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 
 # [Capstone Design (CCC-410)](https://github.com/Awesomehood/Capstone/wiki/Capstone-Design) 
 * [Topic 1 - Ransomware Defense for Small Organizations ](https://github.com/Awesomehood/Capstone/wiki/Ransomware-Defense-for-Small-Organizations)
-* [Topic Idea #2](https://github.com/Awesomehood/Capstone/wiki/Topic-Idea-2)
+* [Topic 2 - APT Demonstration and Analysis](https://github.com/Awesomehood/Capstone/wiki/APT-Demonstration-and-Analysis))
 
 ## Capstone Implantation 
 Coming Spring 2022
