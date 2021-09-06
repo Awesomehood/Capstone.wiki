@@ -4,6 +4,7 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 ## William Atwood
 * [About me](https://github.com/Awesomehood/Capstone/wiki/About-Me)
 * [LinkedIn](https://www.linkedin.com/in/william-atwood-4b765316a/)
+* [My GitHub Repositories](https://github.com/Awesomehood?tab=repositories)
 
 <!DOCTYPE html>
 <head>
@@ -13,7 +14,7 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
     <details>
         <summary><b>Emails</b></summary>
             <p>
-                <b> <u> William.atwood917@gmail.com <b> <u> 
+                <b> William.atwood917@gmail.com <b> 
             </p>
             <p>           
                  William.atwood@mymail.champlain.edu (will be removed after June 2022)
@@ -21,7 +22,7 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
     </details>        
 </body>
 </html>
-* Other Projects
+
 
 # [Capstone Design (CCC-410)](https://github.com/Awesomehood/Capstone/wiki/Capstone-Design) 
 * [Topic 1 - Ransomware Defense for Small Organizations ](https://github.com/Awesomehood/Capstone/wiki/Ransomware-Defense-for-Small-Organizations)
