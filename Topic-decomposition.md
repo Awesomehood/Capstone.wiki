@@ -1,1 +1,1 @@
-![Here is the Decomposition for my ransomware project](https://imgur.com/a/BSnDqiR)
+![](https://github.com/Awesomehood/Capstone/blob/da34f9b06ae096ededa0abfb1ef2cbd5ae571501/Hello!.png)
