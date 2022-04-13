@@ -39,4 +39,4 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 * [End-User guide DRAFT](https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit)
 * [System Admin guide DRAFT](https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit)
 ### Presentations
-* [My Presentation for the 2022 ITS Conference](https://docs.google.com/presentation/d/1AQnfvbGemmf6gKUIhsA9iSU7mtPqQjGBYxfvnEeuXQ0/edit#slide=id.p)
+* [My Presentation for the Champlain College 2022 ITS Conference](https://docs.google.com/presentation/d/1AQnfvbGemmf6gKUIhsA9iSU7mtPqQjGBYxfvnEeuXQ0/edit#slide=id.p)
