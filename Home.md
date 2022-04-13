@@ -33,6 +33,8 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 
 ## Capstone Implantation 
 * [Weekly updates](https://github.com/Awesomehood/Capstone/wiki/William's-Weekly-Updates)
+* [Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2)
+
 ### Documents 
 * https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit
 * https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit
