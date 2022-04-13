@@ -1,5 +1,5 @@
 ### Welcome to William Atwood's Capstone wiki!
-This is the GitHub wiki for my Capstone Project at Champlain College, the project will take place during the 2021-2022 academic year. There are two parts of the Project, the design phase and the implementation phase. 
+This is the GitHub wiki for my Capstone Project at Champlain College, the project will take place during the 2021-2022 academic year. There are two parts to the project, the design phase, and the implementation phase. 
 
 ## William Atwood
 * [About me](https://github.com/Awesomehood/Capstone/wiki/About-Me)
@@ -25,16 +25,16 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 
 
 # Capstone Design (CCC-410)
-* [Topic 1 - Ransomware Defense for Small Organizations ](https://github.com/Awesomehood/Capstone/wiki/Ransomware-Defense-for-Small-Organizations)
+* [Topic 1 - Ransomware Defense for Small Organizations](https://github.com/Awesomehood/Capstone/wiki/Ransomware-Defense-for-Small-Organizations) ***<--Chosen Topic***
 * [Topic 2 - APT Demonstration and Analysis](https://github.com/Awesomehood/Capstone/wiki/APT-Demonstration-and-Analysis))
 * [Topic Decomposition](https://github.com/Awesomehood/Capstone/issues/1#issue-994186888)
 * [References](https://github.com/Awesomehood/Capstone/wiki/References)
 
 
-## Capstone Implantation 
+# Capstone Implantation (CCC-412)
 * [Weekly updates](https://github.com/Awesomehood/Capstone/wiki/William's-Weekly-Updates)
 * [Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2)
-
+* [About the Project](https://github.com/Awesomehood/Capstone/wiki/Ransomware-Defense-for-Small-Organizations)
 ### Documents 
 * https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit
 * https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit
