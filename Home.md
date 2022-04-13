@@ -33,4 +33,8 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 
 ## Capstone Implantation 
 * [Weekly updates](https://github.com/Awesomehood/Capstone/wiki/William's-Weekly-Updates)
-* 
+### Documents 
+* https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit
+* https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit
+### Presentations
+* https://docs.google.com/presentation/d/1AQnfvbGemmf6gKUIhsA9iSU7mtPqQjGBYxfvnEeuXQ0/edit#slide=id.p
