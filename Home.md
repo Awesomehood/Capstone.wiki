@@ -32,4 +32,5 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 
 
 ## Capstone Implantation 
-Coming Spring 2022
+* [Weekly updates](https://github.com/Awesomehood/Capstone/wiki/William's-Weekly-Updates)
+* 
