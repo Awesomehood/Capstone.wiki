@@ -35,6 +35,7 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 * [Weekly updates](https://github.com/Awesomehood/Capstone/wiki/William's-Weekly-Updates)
 * [Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2)
 * [About the Project](https://github.com/Awesomehood/Capstone/wiki/Ransomware-Defense-for-Small-Organizations)
+* [Personal Research](https://github.com/Awesomehood/Capstone/wiki/Personal-Research)
 ### Documents 
 * [End-User guide DRAFT](https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit)
 * [System Admin guide DRAFT](https://docs.google.com/document/d/19u9_FfKVdTfL2wUjxNNYwQwHewUGUPQ5kHEI4XT0hJw/edit)
