@@ -42,5 +42,6 @@ This is the GitHub wiki for my Capstone Project at Champlain College, the projec
 * [Download](https://github.com/Awesomehood/Capstone/raw/main/End%20User%20Video%20Presentation.pptx)
 ### System Admin Guide
 * [System Admin guide - Google Slides](https://docs.google.com/presentation/d/1TCHwMZmXsSyjhNalHJ7lcVghxF0OrATxvuTBL2i-Z6c/edit?usp=sharing)
+* [Download](https://github.com/Awesomehood/Capstone/raw/main/System%20Administrator%20Video%20Presentation.pptx)
 ## Conference Presentations
 * [My Presentation for the Champlain College 2022 ITS Conference](https://docs.google.com/presentation/d/1AQnfvbGemmf6gKUIhsA9iSU7mtPqQjGBYxfvnEeuXQ0/edit#slide=id.p)
