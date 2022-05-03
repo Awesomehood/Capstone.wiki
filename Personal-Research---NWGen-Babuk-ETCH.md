@@ -18,11 +18,27 @@ And then we have this post which is made by the very same `4c3`.
 
 ![media_FQQNjmbWUAwo0cr](https://user-images.githubusercontent.com/54726457/166405058-f6a6566a-e373-4ef7-8ea7-3e65d1c97db3.jpg)
 
+We learn here that the W stands for Worst and Gen is short for Generation. This leads me to believe that the N stands for new. Another assumption I can make is that these users are most likely from generation z. This is just speculation. Please note the profile picture is related to the NWGen logo, as both are related to the Manga/Anime "One Piece", and the two ids are the same confirming this is the same user in both posts. The forum that was going to be used was actually shut down by the FBI on the 12th of April. 
+ 
+No one wants to buy their data as they are mainly targeting children's hospitals. 
+
 ***
-
 Ransomware family - Babuk
-- Found samples on vx underground, write up report on it tomorrow 4/24
+> Babuk ransomware is a new threat that first appeared in January 2021. The
+team is gaining more visibility by advertising on underground forums.
+The encryption function does not differ much from other ransomware. An
+important point to note is the fact that no language blacklist is embedded in
+the malware.
+The codebase itself and artefacts dropped, like the ransom notes, are highly
+similar to what was previously observed in Vasa Locker activities. There is a
+clear connection between the two variants, and probably between the teams,
+if indeed they are not one and the same. 
 
-Potential demo of Babuk ransomware
+([Source](https://www.mcafee.com/enterprise/en-us/assets/reports/rp-babuk-ransomware.pdf))
 
-- Waiting for help from a more knowledgeable peer
+They have defense evasion with ChaCha as well as the key and nonce generate randomly. 
+
+### Demo of Babuk ransomware??
+
+This did not go according to plan, either it got detected or I could not run it. Requires further study to figure out. It is surpisingly hard to attack yourself when you get your malware from a trusted source.
+
